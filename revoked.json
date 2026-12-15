@@ -1,0 +1,5 @@
+{
+  "format": 1,
+  "payload": "{\"kind\":\"nekai-revocation-list\",\"version\":1,\"issued_at\":\"2026-12-15\",\"revoked\":[]}",
+  "signature": "wFYiClBtY5LPhERnaC8B0UiGbnbfL3u7t1RIdeAsUbHVy8Akrmyjo_Gw9JojnYWR_lazVs1a8YJMcHMXeI8wAw"
+}
